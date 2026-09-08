@@ -1,0 +1,498 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Perniagaan, Ekonomi dan Perakaunan (FPEP)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "2 Ramps, 1 OKU designated restroom, 1 Lift & 2 OKU designated parking spots",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.112865, 6.0326372]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Psikologi & Kerja Sosial (FPKS)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "7 Ramps, 4 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1189946, 6.0297497]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Pendidikan & Pengajian Sukan (FPPS)",
+        "category": "OKU Restroom, Lift, OKU Parking",
+        "details": "4 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1177181, 6.0303528]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Sains & Sumber Alam (FSSA)",
+        "category": "OKU Restroom, Lift",
+        "details": "28 OKU designated restrooms & 2 Lifts",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1206197, 6.0328749]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Security Division of UMS",
+        "category": "OKU Parking",
+        "details": "1 OKU designated parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.118861, 6.0324814]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pusat Persediaan Sains & Teknologi (PPST)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "2 Ramps, 3 OKU designated restrooms, 1 Lift & 2 OKU designated parking spots",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1186877, 6.0311806]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pusat Penataran Ilmu & Bahasa (PPIB)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "5 Ramps, 8 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.117905, 6.0322291]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahagian Perkhidmatan Akademik (BPA)",
+        "category": "OKU Parking",
+        "details": "1 OKU designated parking spot",
+        "markerColor": "red"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1305808, 6.0457054]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DKP Baru",
+        "category": "Ramp, OKU Restroom, OKU Parking",
+        "details": "1 Ramp, 4 OKU designated restrooms & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1305489, 6.0463176]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Perubatan & Sains Kesihatan (FPSK)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "4 Ramps, 24 OKU designated restrooms, 5 Lifts & 3 OKU designated parking spots",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1317718, 6.0510454]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "UMS Library",
+        "category": "Tactile Paving, OKU Restroom, Lift, OKU Parking",
+        "details": "1 Tactile Paving, 7 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.118063, 6.0340488]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jabatan Hal Ehwal Pelajar (JHEP)",
+        "category": "Tactile Paving, Ramp, OKU Restroom, OKU Parking",
+        "details": "1 Tactile Paving, 2 Ramps, 1 OKU designated restroom & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1203707, 6.0366867]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "UMS Mosque",
+        "category": "Tactile Paving, Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "1 Tactile Paving, 1 Ramp, 2 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1250358, 6.0379761]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pusat Islam UMS (PIUMS)",
+        "category": "OKU Restroom",
+        "details": "1 OKU designated restroom",
+        "markerColor": "red"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1254957, 6.0390388]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chancellery Hall",
+        "category": "Ramp, OKU Restroom",
+        "details": "8 Ramps & 5 OKU designated restrooms",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1185978, 6.036425]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Perhutanan Tropika (FPT)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "2 Ramps, 2 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1264513, 6.0362468]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chancellory Building",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "3 Ramps, 20 OKU designated restrooms, 2 Lifts & 2 OKU designated parking spots",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1155067, 6.0361357]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "UMS Digital Department",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "1 Ramp, 2 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1271345, 6.0402246]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Pemakanan & Sains Makanan (FSMP)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "2 Ramps, 3 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1275253, 6.0380144]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Komputeran & Informatik (FKI)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "1 Ramp, 10 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1222224, 6.0362207]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Kejuruteraan (FKJ)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "1 Ramp, 8 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1213694, 6.0350018]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pusat Rawatan Warga",
+        "category": "Ramp, OKU Restroom, OKU Parking",
+        "details": "2 Ramps, 1 OKU designated restroom & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.126065, 6.0409513]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "UMS Sport Centre",
+        "category": "Ramp, OKU Restroom, OKU Parking",
+        "details": "1 Ramp, 1 OKU designated restrooms & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1272414, 6.0428408]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jabatan Pembangunan & Penyelenggaraan (JPP)",
+        "category": "Ramp, OKU Parking",
+        "details": "1 Ramp & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1281601, 6.0405985]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pusat Pengajian Pascasiswazah",
+        "category": "Ramp, OKU Parking",
+        "details": "2 Ramps & 4 OKU designated parking spots",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1294173, 6.045741]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pusat Penyelidikan & Inovasi (PPI)",
+        "category": "OKU Parking",
+        "details": "1 OKU designated parking spot",
+        "markerColor": "red"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1296963, 6.0403301]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pusat Instrumentasi & Perkhidmatan Sains (PIPS)",
+        "category": "OKU Restroom",
+        "details": "1 OKU designated restroom",
+        "markerColor": "red"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1293579, 6.0400286]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kolej Kediaman Tun Fuad (KKTF)",
+        "category": "Tactile Paving, Ramp, OKU Restroom, OKU Parking",
+        "details": "2 Tactile Pavings, 8 Ramps, 4 OKU designated restrooms & 2 OKU designated parking spots",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1242163, 6.0435067]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kolej Kediaman Tun Mustapha (KKTM)",
+        "category": "Ramp",
+        "details": "3 Ramps",
+        "markerColor": "red"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1235187, 6.0416785]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Institut Penyelidikan Bioteknologi (IPB)",
+        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "1 Ramp, 2 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1134531, 6.037332]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Institut Penyelidikan Marin Borneo (IPMB)",
+        "category": "OKU Restroom, OKU Parking",
+        "details": "3 OKU designated restrooms & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1121061, 6.0398298]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Sains Sosial & Kemanusiaan (FSSK)",
+        "category": "Tactile Paving, Ramp, OKU Restroom, Lift, OKU Parking",
+        "details": "1 Tactile Paving, 3 Ramps, 8 OKU designated restrooms, 1 Lift & 2 OKU designated parking spots",
+        "markerColor": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1163648, 6.0314051]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pusat Minda Lestari (PML)",
+        "category": "Tactile Paving, Ramp, OKU Parking",
+        "details": "3 Tactile Pavings, 2 Ramps & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1138944, 6.0341133]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Pertanian Lestari (FPL)",
+        "category": "Ramp, OKU Restroom, OKU Parking",
+        "details": "1 Ramp, 2 OKU designated restrooms & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [118.0085704, 5.9302781]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Recital Hall",
+        "category": "Ramp, OKU Restroom, OKU Parking",
+        "details": "2 Ramp, 1 OKU designated restroom & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1141743, 6.0321412]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fakulti Pertanian Lestari (FPL)",
+        "category": "Ramp, OKU Restroom, OKU Parking",
+        "details": "1 Ramp, 2 OKU designated restrooms & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [118.0085704, 5.9302781]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Akademi Seni & Teknologi Kreatif (ASTiF)",
+        "category": "Ramp, OKU Restroom, OKU Parking",
+        "details": "5 Ramps, 4 OKU designated restrooms & 1 OKU designated parking spot",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.115256, 6.0319528]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DKP Lama",
+        "category": "Ramp, OKU Restroom",
+        "details": "1 Ramp & 1 OKU designated restroom",
+        "markerColor": "yellow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.1148166, 6.0339406]
+      }
+    }
+  ]
+}
