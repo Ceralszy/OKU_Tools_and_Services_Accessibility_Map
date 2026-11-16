@@ -5,9 +5,59 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Perniagaan, Ekonomi dan Perakaunan (FPEP)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "2 Ramps, 1 OKU designated restroom, 1 Lift & 2 OKU designated parking spots",
-        "markerColor": "green"
+        "hoverImage": "images/FPEP_Cover.jpg",
+        "category": "Ramp, Tandas OKU, Lif, Parkir OKU",
+        "details": "2 Ramp, 4 Tandas OKU, 1 Lif & 2 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer FPEP, UMS",
+            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPEP_Ramp_1.jpg","images/FPEP_Ramp_2.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FPEP_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Tandas OKU, 1  Lif",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FPEP_Toilet_1.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/FPEP_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FPEP_Parking_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1 hingga 3",
+            "kawasanDetails": "3 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FPEP_Toilet_2.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -18,9 +68,63 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Psikologi & Kerja Sosial (FPKS)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "7 Ramps, 4 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "hoverImage": "images/FPKS_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "9 Ramp, 4 Tandas OKU, 1 Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer FPKS, UMS",
+            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPKS_Ramp_1.jpg","images/FPKS_Ramp_2.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FPKS_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "5 Ramp, 2 Tandas OKU, 1  Lif",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPKS_Ramp_3.jpg","images/FPKS_Ramp_4.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FPKS_Toilet_1.jpg","images/FPKS_Toilet_2.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/FPKS_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "2 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPKS_Ramp_5.jpg","images/FPKS_Ramp_6.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FPKS_Toilet_3.jpg","images/FPKS_Toilet_4.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -31,9 +135,59 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Pendidikan & Pengajian Sukan (FPPS)",
-        "category": "OKU Restroom, Lift, OKU Parking",
-        "details": "4 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "hoverImage": "images/FPPS_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "2 Ramp, 4 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer FPPS, UMS",
+            "kawasanDetails": "1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FPPS_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Ramp, 2 Tandas OKU, 1  Lif",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPPS_Ramp_2.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FPPS_Toilet_1.jpg","images/FPPS_Toilet_2.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/FPPS_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Laluan Masuk Gimnasium (Luar Bangunan)",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPPS_Ramp_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1 (Dalam Bangunan)",
+            "kawasanDetails": "2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FPPS_Toilet_3.jpg","images/FPPS_Toilet_4.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -43,10 +197,207 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Fakulti Sains & Sumber Alam (FSSA)",
-        "category": "OKU Restroom, Lift",
-        "details": "28 OKU designated restrooms & 2 Lifts",
-        "markerColor": "yellow"
+        "name": "Fakulti Sains & Teknologi (FST)",
+        "hoverImage": "images/FST_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif",
+        "details": "5 Ramp, 39 Tandas OKU & 2  Lif",
+        "blocks": [
+          {
+            "blockName": "BLOK A (KIRI)",
+            "areas": [
+              {
+                "kawasanName": "Foyer FST, UMS",
+                "kawasanDetails": "1 Ramp",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/FST_Ramp_1.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_1.jpg","images/FST_Toilet_2.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_3.jpg","images/FST_Toilet_4.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_5.jpg","images/FST_Toilet_6.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK A (KANAN)",
+            "areas": [
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_7.jpg","images/FST_Toilet_8.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_9.jpg","images/FST_Toilet_10.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "2 Tandas OKU" ,
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_11.jpg","images/FST_Toilet_12.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK A (TENGAH)",
+            "areas": [
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Ramp",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/FST_Ramp_2.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Ramp",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/FST_Ramp_3.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK B",
+            "areas": [
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Ramp, 6 Tandas OKU, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/FST_Ramp_4.jpg"]
+                  },
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_13.jpg", "images/FST_Toilet_14.jpg", "images/FST_Toilet_15.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": [
+                      "images/FST_Lif_1.jpg"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_16.jpg", "images/FST_Toilet_17.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "6 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_18.jpg", "images/FST_Toilet_19.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK C",
+            "areas": [
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Ramp, 5 Tandas OKU, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/FST_Ramp_5.jpg"]
+                  },
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_20.jpg", "images/FST_Toilet_21.jpg", "images/FST_Toilet_22.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": [
+                      "images/FST_Lif_2.jpg"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_23.jpg", "images/FST_Toilet_24.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "6 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FST_Toilet_25.jpg", "images/FST_Toilet_26.jpg", "images/FST_Toilet_27.jpg"]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -56,9 +407,51 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Security Division of UMS",
-        "category": "OKU Parking",
-        "details": "1 OKU designated parking"
+        "name": "EcoCampus Visitor Information Centre (EVIC)",
+        "hoverImage": "images/Eco_Cover.jpg",
+        "category": "Ramp",
+        "details": "3 Ramp",
+        "areas": [
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "3 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Eco_Ramp_1.jpg", "images/Eco_Ramp_2.jpg", "images/Eco_Ramp_3.jpg"]
+              }
+            ]
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [116.122350, 6.032256]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bahagian Keselamatan, Universiti Malaysia Sabah",
+        "hoverImage": "images/Security_Cover.jpg",
+        "category": "Ramp, Parkir OKU",
+        "details": "1 Ramp, 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Security_Ramp_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/Security_Parking_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -69,9 +462,49 @@
       "type": "Feature",
       "properties": {
         "name": "Pusat Persediaan Sains & Teknologi (PPST)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "2 Ramps, 3 OKU designated restrooms, 1 Lift & 2 OKU designated parking spots",
-        "markerColor": "green"
+        "hoverImage": "images/PPST_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "4 Ramp, 3 Tandas OKU, 1  Lif & 2 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "2 Tandas OKU, 1 Lif",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PPST_Toilet_1.jpg", "images/PPST_Toilet_2.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/PPST_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Luar Bangunan)",
+            "kawasanDetails": "4 Ramp, 2 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PPST_Ramp_1.jpg", "images/PPST_Ramp_2.jpg", "images/PPST_Ramp_3.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/PPST_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PPST_Toilet_3.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -82,9 +515,73 @@
       "type": "Feature",
       "properties": {
         "name": "Pusat Penataran Ilmu & Bahasa (PPIB)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "5 Ramps, 8 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "hoverImage": "images/PPIB_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "5 Ramp, 8 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer PPIB, UMS",
+            "kawasanDetails": "2 Ramp, 1 Lif, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PPIB_Ramp_1.jpg", "images/PPIB_Ramp_2.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/PPIB_Lif_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/PPIB_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "3 Ramp, 2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PPIB_Ramp_3.jpg", "images/PPIB_Ramp_4.jpg", "images/PPIB_Ramp_5.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PPIB_Toilet_1.jpg", "images/PPIB_Toilet_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PPIB_Toilet_3.jpg", "images/PPIB_Toilet_4.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 2",
+            "kawasanDetails": "2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PPIB_Toilet_5.jpg", "images/PPIB_Toilet_6.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 3",
+            "kawasanDetails": "2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PPIB_Toilet_7.jpg", "images/PPIB_Toilet_8.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -95,9 +592,21 @@
       "type": "Feature",
       "properties": {
         "name": "Bahagian Perkhidmatan Akademik (BPA)",
-        "category": "OKU Parking",
-        "details": "1 OKU designated parking spot",
-        "markerColor": "red"
+        "hoverImage": "images/BPA_Cover.jpg",
+        "category": "Parkir OKU",
+        "details": "1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer PPIB, UMS",
+            "kawasanDetails": "2 Ramp, 1 Lif, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/BPA_Parking_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -107,10 +616,50 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "DKP Baru",
-        "category": "Ramp, OKU Restroom, OKU Parking",
-        "details": "1 Ramp, 4 OKU designated restrooms & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "name": "Dewan Kuliah Pusat 2 - DKP Baru",
+        "hoverImage": "images/DKPB_Cover.jpg",
+        "category": "Ramp, Tandas OKU, Parkir OKU",
+        "details": "5 Ramp, 4 Tandas OKU & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer (Belakang Bangunan)",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/DKPB_Ramp_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Belakang Bangunan)",
+            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/DKPB_Ramp_2.jpg", "images/DKPB_Ramp_3.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/DKPB_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "2 Ramp, 4 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/DKPB_Ramp_4.jpg", "images/DKPB_Ramp_5.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/DKPB_Toilet_1.jpg", "images/DKPB_Toilet_2.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -121,9 +670,329 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Perubatan & Sains Kesihatan (FPSK)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "4 Ramps, 24 OKU designated restrooms, 5 Lifts & 3 OKU designated parking spots",
-        "markerColor": "green"
+        "hoverImage": "images/FPSK_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "8 Ramp, 24 Tandas OKU, 6  Lif & 3 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Luar Bangunan FPSK, UMS",
+            "kawasanDetails": "4 Ramp, 3 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPSK_Ramp_1.jpg", "images/FPSK_Ramp_2.jpg", "images/FPSK_Ramp_3.jpg", "images/FPSK_Ramp_4.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FPSK_Parking_1.jpg", "images/FPSK_Parking_2.jpg"]
+              }
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "blockName": "BLOK A1",
+            "areas": [
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "1 Tandas, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_1.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/FPSK_Lif_1.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_2.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_3.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_4.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK A2",
+            "areas": [
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "1 Tandas, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_5.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/FPSK_Lif_2.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_6.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_7.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_8.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK B",
+            "areas": [
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "1 Ramp, 1 Tandas, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/FPSK_Ramp_5.jpg"]
+                  },
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_9.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/FPSK_Lif_3.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_10.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_11.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_12.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK C",
+            "areas": [
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "1 Tandas, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_13.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/FPSK_Lif_4.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "3 Ramp, 1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/FPSK_Ramp_6.jpg", "images/FPSK_Ramp_7.jpg", "images/FPSK_Ramp_8.jpg"]
+                  },
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_14.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_15.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_16.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK D",
+            "areas": [
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "1 Tandas, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_17.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/FPSK_Lif_5.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_18.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_19.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_20.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK E",
+            "areas": [
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "1 Tandas, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_21.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/FPSK_Lif_6.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_22.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_23.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FPSK_Toilet_24.jpg"]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -133,10 +1002,82 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "UMS Library",
-        "category": "Tactile Paving, OKU Restroom, Lift, OKU Parking",
-        "details": "1 Tactile Paving, 7 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "name": "Perpustakaan UMS",
+        "hoverImage": "images/Library_Cover.jpg",
+        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "1 Tactile, 4 Ramp, 6 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer Perpustakaan, UMS",
+            "kawasanDetails": "1 Tactile, 1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5e1a7",
+                "images": ["images/Library_Tactile_1.jpg"]
+              },
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Library_Ramp_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/Library_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Ramp, 2 Tandas OKU, 1 Lif",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Library_Ramp_4.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/Library_Toilet_2.jpg", "images/Library_Toilet_3.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/Library_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Luar Bangunan)",
+            "kawasanDetails": "2 Ramp, 1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Library_Ramp_2.jpg", "images/Library_Ramp_3.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/Library_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/Library_Toilet_4.jpg", "images/Library_Toilet_5.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 2",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/Library_Toilet_6.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -147,9 +1088,49 @@
       "type": "Feature",
       "properties": {
         "name": "Jabatan Hal Ehwal Pelajar (JHEP)",
-        "category": "Tactile Paving, Ramp, OKU Restroom, OKU Parking",
-        "details": "1 Tactile Paving, 2 Ramps, 1 OKU designated restroom & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "hoverImage": "images/JHEP_Cover.jpg",
+        "category": "Tactile, Ramp, Tandas OKU, Parkir OKU",
+        "details": "1 Tactile, 3 Ramp, 1 Tandas OKU & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer JHEP, UMS",
+            "kawasanDetails": "1 Tactile, 1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5e1a7",
+                "images": ["images/JHEP_Tactile_1.jpg"]
+              },
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/JHEP_Ramp_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Dalam Bangunan",
+            "kawasanDetails": "2 Ramp, 1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/JHEP_Ramp_2.jpg", "images/JHEP_Ramp_3.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/JHEP_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/Library_Parking_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -159,10 +1140,38 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "UMS Mosque",
-        "category": "Tactile Paving, Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "1 Tactile Paving, 1 Ramp, 2 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "name": "Masjid UMS",
+        "hoverImage": "images/Mosque_Cover.jpg",
+        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "1 Tactile, 3 Ramp, 2 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Tactile, 3 Ramp, 2 Tandas OKU, 1  Lif & 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5e1a7",
+                "images": ["images/Mosque_Tactile_1.jpg"]
+              },
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Mosque_Ramp_1.jpg", "images/Mosque_Ramp_2.jpg", "images/Mosque_Ramp_3.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/Mosque_Toilet_1.jpg", "images/Mosque_Toilet_2.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/Mosque_Lif_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/Mosque_Parking_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -173,9 +1182,21 @@
       "type": "Feature",
       "properties": {
         "name": "Pusat Islam UMS (PIUMS)",
-        "category": "OKU Restroom",
-        "details": "1 OKU designated restroom",
-        "markerColor": "red"
+        "hoverImage": "images/PIUMS_Cover.jpg",
+        "category": "Tandas OKU",
+        "details": "1 Tandas OKU",
+        "areas": [
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PIUMS_Toilet_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -185,10 +1206,60 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Chancellery Hall",
-        "category": "Ramp, OKU Restroom",
-        "details": "8 Ramps & 5 OKU designated restrooms",
-        "markerColor": "yellow"
+        "name": "Dewan Canselor",
+        "hoverImage": "images/DC_Cover.jpg",
+        "category": "Ramp, Tandas OKU",
+        "details": "14 Ramp & 3 Tandas OKU",
+        "areas": [
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "9 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/DC_Ramp_1.jpg", "images/DC_Ramp_2.jpg", "images/DC_Ramp_3.jpg", "images/DC_Ramp_4.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "2 Ramp, 1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/DC_Ramp_5.jpg", "images/DC_Ramp_6.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/DC_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 2",
+            "kawasanDetails": "2 Ramp, 2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/DC_Ramp_7.jpg", "images/DC_Ramp_8.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/DC_Toilet_2.jpg", "images/DC_Toilet_3.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/DC_Ramp_9.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -199,9 +1270,59 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Perhutanan Tropika (FPT)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "2 Ramps, 2 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "hoverImage": "images/FPT_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "10 Ramp, 2 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer FPT, UMS",
+            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPT_Ramp_1.jpg", "images/FPT_Ramp_2.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FPT_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Tandas OKU, 1 Lif",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FPT_Toilet_1.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/FPT_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Luar Bangunan)",
+            "kawasanDetails": "8 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FPT_Ramp_3.jpg", "images/FPT_Ramp_4.jpg", "images/FPT_Ramp_5.jpg", "images/FPT_Ramp_6.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FPT_Toilet_2.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -211,10 +1332,162 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Chancellory Building",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "3 Ramps, 20 OKU designated restrooms, 2 Lifts & 2 OKU designated parking spots",
-        "markerColor": "green"
+        "name": "Bangunan Canselori",
+        "hoverImage": "images/BC_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "3 Ramp, 19 Tandas OKU, 3  Lif & 2 Parkir OKU",
+        "blocks": [
+          {
+            "blockName": "BLOK Utara",
+            "areas": [
+              {
+                "kawasanName": "Luar Bangunan",
+                "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/BC_Ramp_1.jpg"]
+                  },
+                  {
+                    "boxColor": "#c8e5a7",
+                    "images": ["images/BC_Parking_1.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "2 Tandas OKU, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_1.jpg","images/BC_Toilet_2.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/BC_Lif_1.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 4",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_3.jpg","images/BC_Toilet_4.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 5",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_5.jpg","images/BC_Toilet_6.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 6",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_7.jpg","images/BC_Toilet_8.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK Selatan",
+            "areas": [
+              {
+                "kawasanName": "Luar Bangunan",
+                "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/BC_Ramp_2.jpg"]
+                  },
+                  {
+                    "boxColor": "#c8e5a7",
+                    "images": ["images/BC_Parking_2.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "2 Tandas OKU, 1 Ramp",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_9.jpg","images/BC_Toilet_10.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/BC_Ramp_3.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_11.jpg","images/BC_Toilet_12.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "2 Tandas OKU, 2 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_13.jpg","images/BC_Toilet_14.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/BC_Lif_2.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 4",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_15.jpg","images/BC_Toilet_16.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 5",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_17.jpg","images/BC_Toilet_18.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 6",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/BC_Toilet_19.jpg"]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -224,10 +1497,50 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "UMS Digital Department",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "1 Ramp, 2 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "name": "Jabatan Digital (UMS)",
+        "hoverImage": "images/Digital_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "1 Ramp, 2 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer Jabatan Digital, UMS",
+            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Digital_Ramp_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/Digital_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Tandas OKU, 1 Lif",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/Digital_Toilet_1.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/Digital_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/Digital_Toilet_2.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -238,9 +1551,73 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Pemakanan & Sains Makanan (FSMP)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "2 Ramps, 3 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "hoverImage": "images/FSMP_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "11 Ramp, 3 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer FSMP, UMS",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FSMP_Ramp_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "5 Ramp, 1 Tandas OKU, 1 Lif",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FSMP_Ramp_2.jpg", "images/FSMP_Ramp_3.jpg", "images/FSMP_Ramp_4.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FSMP_Toilet_1.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/FSMP_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Luar Bangunan)",
+            "kawasanDetails": "5 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FSMP_Ramp_5.jpg", "images/FSMP_Ramp_6.jpg", "images/FSMP_Ramp_7.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FSMP_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FSMP_Toilet_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 2",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FSMP_Toilet_3.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -251,9 +1628,59 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Komputeran & Informatik (FKI)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "1 Ramp, 10 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "hoverImage": "images/FKI_Cover.jpg",
+        "category": "Ramp, Tandas OKU, Parkir OKU",
+        "details": "1 Ramp, 6 Tandas OKU & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Tempat Letak Kereta",
+            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FKI_Ramp_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FKI_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 3",
+            "kawasanDetails": "2 Tandas OKU, 1 Lif",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FKI_Toilet_1.jpg", "images/FKI_Toilet_2.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/FKI_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 4",
+            "kawasanDetails": "2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FKI_Toilet_3.jpg", "images/FKI_Toilet_4.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 5",
+            "kawasanDetails": "2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FKI_Toilet_5.jpg", "images/FKI_Toilet_6.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -264,9 +1691,211 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Kejuruteraan (FKJ)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "1 Ramp, 8 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "hoverImage": "images/FKJ_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "5 Ramp, 20 Tandas OKU, 3  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer FKJ, UMS",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FKJ_Ramp_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Hadapan Bangunan",
+            "kawasanDetails": "1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FKJ_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Kafeteria",
+            "kawasanDetails": "2 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FKJ_Ramp_2.jpg", "images/FKJ_Ramp_3.jpg"]
+              }
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "blockName": "BLOK A (KANAN)",
+            "areas": [
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "2 Tandas",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_1.jpg", "images/FKJ_Toilet_2.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_3.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_4.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_5.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK A (KIRI)",
+            "areas": [
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_6.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_7.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_8.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK B",
+            "areas": [
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "2 Tandas OKU, 2 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_9.jpg", "images/FKJ_Toilet_10.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/FKJ_Lif_1.jpg", "images/FKJ_Lif_2.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "2 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_11.jpg", "images/FKJ_Toilet_12.jpg"]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "blockName": "BLOK C",
+            "areas": [
+              {
+                "kawasanName": "Aras Bawah",
+                "kawasanDetails": "2 Ramp",
+                "facilities": [
+                  {
+                    "boxColor": "#e5a7a7",
+                    "images": ["images/FKJ_Ramp_4.jpg", "images/FKJ_Ramp_5.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 1",
+                "kawasanDetails": "2 Tandas OKU, 1 Lif",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_13.jpg", "images/FKJ_Toilet_14.jpg"]
+                  },
+                  {
+                    "boxColor": "#dca7e5",
+                    "images": ["images/FKJ_Lif_3.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 2",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_15.jpg", "images/FKJ_Toilet_16.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 3",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_17.jpg", "images/FKJ_Toilet_18.jpg"]
+                  }
+                ]
+              },
+              {
+                "kawasanName": "Aras 4",
+                "kawasanDetails": "1 Tandas OKU",
+                "facilities": [
+                  {
+                    "boxColor": "#a7cae5",
+                    "images": ["images/FKJ_Toilet_19.jpg", "images/FKJ_Toilet_20.jpg"]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -277,9 +1906,47 @@
       "type": "Feature",
       "properties": {
         "name": "Pusat Rawatan Warga",
-        "category": "Ramp, OKU Restroom, OKU Parking",
-        "details": "2 Ramps, 1 OKU designated restroom & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "hoverImage": "images/PRW_Cover.jpg",
+        "category": "Ramp, Tandas OKU, Parkir OKU",
+        "details": "2 Ramp, 1 Tandas OKU & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer PRW, UMS",
+            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PRW_Ramp_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/PRW_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PRW_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan (Bahagian Belakang)",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": [
+                  "images/PRW_Ramp_2.jpg"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -289,10 +1956,48 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "UMS Sport Centre",
-        "category": "Ramp, OKU Restroom, OKU Parking",
-        "details": "1 Ramp, 1 OKU designated restrooms & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "name": "Pusat Sukan",
+        "hoverImage": "images/PS_Cover.jpg",
+        "category": "Ramp, Tandas OKU, Parkir OKU",
+        "details": "2 Ramp, 1 Tandas OKU & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer Pusat Sukan, UMS",
+            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PS_Ramp_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/PS_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PS_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan (Bahagian Belakang)",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": [
+                  "images/PS_Ramp_2.jpg"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -303,9 +2008,25 @@
       "type": "Feature",
       "properties": {
         "name": "Jabatan Pembangunan & Penyelenggaraan (JPP)",
-        "category": "Ramp, OKU Parking",
-        "details": "1 Ramp & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "hoverImage": "images/JPP_Cover.jpg",
+        "category": "Ramp, Parkir OKU",
+        "details": "1 Ramp & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/JPP_Ramp_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/JPP_Parking_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -316,9 +2037,31 @@
       "type": "Feature",
       "properties": {
         "name": "Pusat Pengajian Pascasiswazah",
-        "category": "Ramp, OKU Parking",
-        "details": "2 Ramps & 4 OKU designated parking spots",
-        "markerColor": "yellow"
+        "hoverImage": "images/PPP_Cover.jpg",
+        "category": "Ramp, Parkir OKU",
+        "details": "2 Ramp & 4 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer Pusat Pengajian Pascasiswazah, UMS",
+            "kawasanDetails": "2 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PPP_Ramp_1.jpg", "images/PPP_Ramp_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Foyer Pusat Pengajian Pascasiswazah, UMS",
+            "kawasanDetails": "4 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/PPP_Parking_1.jpg", "images/PPP_Parking_2.jpg", "images/PPP_Parking_3.jpg", "images/PPP_Parking_4.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -329,9 +2072,21 @@
       "type": "Feature",
       "properties": {
         "name": "Pusat Penyelidikan & Inovasi (PPI)",
-        "category": "OKU Parking",
-        "details": "1 OKU designated parking spot",
-        "markerColor": "red"
+        "hoverImage": "images/PPI_Cover.jpg",
+        "category": "Parkir OKU",
+        "details": "1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/PPI_Parking_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -342,9 +2097,35 @@
       "type": "Feature",
       "properties": {
         "name": "Pusat Instrumentasi & Perkhidmatan Sains (PIPS)",
-        "category": "OKU Restroom",
-        "details": "1 OKU designated restroom",
-        "markerColor": "red"
+        "hoverImage": "images/PIPS_Cover.jpg",
+        "category": "Ramp, Tandas OKU",
+        "details": "4 Ramp, 1 Tandas OKU",
+        "areas": [
+          {
+            "kawasanName": "Dalam Bangunan",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/PIPS_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "2 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PIPS_Ramp_1.jpg", "images/PIPS_Ramp_2.jpg"]
+              },
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PIPS_Ramp_3.jpg", "images/PIPS_Ramp_4.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -355,9 +2136,95 @@
       "type": "Feature",
       "properties": {
         "name": "Kolej Kediaman Tun Fuad (KKTF)",
-        "category": "Tactile Paving, Ramp, OKU Restroom, OKU Parking",
-        "details": "2 Tactile Pavings, 8 Ramps, 4 OKU designated restrooms & 2 OKU designated parking spots",
-        "markerColor": "green"
+        "hoverImage": "images/KKTF_Cover.jpg",
+        "category": "Tactile, Ramp, Tandas OKU, Parkir OKU",
+        "details": "4 Tactile, 11 Ramp, 4 Tandas OKU & 2 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Blok G (Blok Lelaki OKU)",
+            "kawasanDetails": "1 Tactile, 2 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5e1a7",
+                "images": ["images/KKTF_Tactile_1.jpg"]
+              },
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/KKTF_Ramp_1.jpg", "images/KKTF_Ramp_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Pintu Belakang Blok G",
+            "kawasanDetails": "1 Tactile, 1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5e1a7",
+                "images": ["images/KKTF_Tactile_2.jpg"]
+              },
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/KKTF_Ramp_3.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah Blok G (Dalam Bangunan)",
+            "kawasanDetails": "2 Tandas",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/KKTF_Toilet_1.jpg", "images/KKTF_Toilet_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Blok B (Blok Perempuan OKU)",
+            "kawasanDetails": "2 Tactile, 3 Ramp, 2 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5e1a7",
+                "images": ["images/KKTF_Tactile_3.jpg", "images/KKTF_Tactile_4.jpg"]
+              },
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/KKTF_Ramp_4.jpg", "images/KKTF_Ramp_5.jpg", "images/KKTF_Ramp_6.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/KKTF_Toilet_3.jpg", "images/KKTF_Toilet_4.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Dewan Serbaguna KKTF, UMS",
+            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/KKTF_Ramp_7.jpg", "images/KKTF_Ramp_8.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/KKTF_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Kafeteria KKTF, UMS",
+            "kawasanDetails": "3 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/KKTF_Ramp_9.jpg", "images/KKTF_Ramp_10.jpg", "images/KKTF_Ramp_10.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/KKTF_Parking_2.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -368,9 +2235,31 @@
       "type": "Feature",
       "properties": {
         "name": "Kolej Kediaman Tun Mustapha (KKTM)",
+        "hoverImage": "images/KKTM_Cover.jpg",
         "category": "Ramp",
-        "details": "3 Ramps",
-        "markerColor": "red"
+        "details": "5 Ramp",
+        "areas": [
+          {
+            "kawasanName": "Dewan Serbaguna KKTM, UMS",
+            "kawasanDetails": "2 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/KKTM_Ramp_1.jpg", "images/KKTM_Ramp_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Kafeteria KKTM, UMS",
+            "kawasanDetails": "3 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/KKTM_Ramp_3.jpg", "images/KKTM_Ramp_4.jpg", "images/KKTM_Ramp_5.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -381,9 +2270,63 @@
       "type": "Feature",
       "properties": {
         "name": "Institut Penyelidikan Bioteknologi (IPB)",
-        "category": "Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "1 Ramp, 2 OKU designated restrooms, 1 Lift & 1 OKU designated parking spot",
-        "markerColor": "green"
+        "hoverImage": "images/IPB_Cover.jpg",
+        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "3 Ramp, 2 Tandas OKU, 1  Lif & 2 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer IPB, UMS",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/IPB_Ramp_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Ramp, 1 Tandas",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/IPB_Ramp_2.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/IPB_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1 (Dalam Bangunan)",
+            "kawasanDetails": "1 Ramp, 1 Tandas, 1 Lif",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/IPB_Ramp_3.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/IPB_Toilet_2.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/IPB_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "2 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/IPB_Parking_1.jpg", "images/IPB_Parking_2.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -394,9 +2337,51 @@
       "type": "Feature",
       "properties": {
         "name": "Institut Penyelidikan Marin Borneo (IPMB)",
-        "category": "OKU Restroom, OKU Parking",
-        "details": "3 OKU designated restrooms & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "hoverImage": "images/IPMB_Cover.jpg",
+        "category": "Ramp, Tandas OKU, Parkir OKU",
+        "details": "1 Ramp, 2 Tandas OKU & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Tandas",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/IPMB_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1 (Dalam Bangunan)",
+            "kawasanDetails": "1 Tandas",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/IPMB_Toilet_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/IPMB_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Luar Bangunan)",
+            "kawasanDetails": "1 Ramp ",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/IPMB_Ramp_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -407,9 +2392,87 @@
       "type": "Feature",
       "properties": {
         "name": "Fakulti Sains Sosial & Kemanusiaan (FSSK)",
-        "category": "Tactile Paving, Ramp, OKU Restroom, Lift, OKU Parking",
-        "details": "1 Tactile Paving, 3 Ramps, 8 OKU designated restrooms, 1 Lift & 2 OKU designated parking spots",
-        "markerColor": "green"
+        "hoverImage": "images/FSSK_Cover.jpg",
+        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parkir OKU",
+        "details": "2 Tactile, 3 Ramp, 7 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer FSSK, UMS",
+            "kawasanDetails": "1 Tactile, 2 Ramp, 1 Lif",
+            "facilities": [
+              {
+                "boxColor": "#e5e1a7",
+                "images": ["images/FSSK_Tactile_1.jpg"]
+              },
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FSSK_Ramp_1.jpg", "images/FSSK_Ramp_2.jpg"]
+              },
+              {
+                "boxColor": "#dca7e5",
+                "images": ["images/FSSK_Lif_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/FSSK_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah",
+            "kawasanDetails": "1 Ramp, 1 Tandas OKU ",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/FSSK_Ramp_3.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FSSK_Toilet_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "1 Tactile, 2 Tandas",
+            "facilities": [
+              {
+                "boxColor": "#e5e1a7",
+                "images": ["images/FSSK_Tactile_2.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FSSK_Toilet_2.jpg", "images/FSSK_Toilet_3.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 2",
+            "kawasanDetails": "2 Tandas",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FSSK_Toilet_4.jpg", "images/FSSK_Toilet_5.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 3",
+            "kawasanDetails": "2 Tandas",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/FSSK_Toilet_6.jpg", "images/FSSK_Toilet_7.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -420,9 +2483,45 @@
       "type": "Feature",
       "properties": {
         "name": "Pusat Minda Lestari (PML)",
-        "category": "Tactile Paving, Ramp, OKU Parking",
-        "details": "3 Tactile Pavings, 2 Ramps & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "hoverImage": "images/PML_Cover.jpg",
+        "category": "Ramp, Parkir OKU",
+        "details": "7 Ramp & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer PML, UMS",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PML_Ramp_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Dalam Bangunan",
+            "kawasanDetails": "5 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PML_Ramp_2.jpg", "images/PML_Ramp_3.jpg", "images/PML_Ramp_4.jpg", "images/PML_Ramp_5.jpg", "images/PML_Ramp_6.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/PML_Ramp_7.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/PML_Parking_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -432,23 +2531,46 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Fakulti Pertanian Lestari (FPL)",
-        "category": "Ramp, OKU Restroom, OKU Parking",
-        "details": "1 Ramp, 2 OKU designated restrooms & 1 OKU designated parking spot",
-        "markerColor": "yellow"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [118.0085704, 5.9302781]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Recital Hall",
-        "category": "Ramp, OKU Restroom, OKU Parking",
-        "details": "2 Ramp, 1 OKU designated restroom & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "name": "Dewan Resital",
+        "hoverImage": "images/Resital_Cover.jpg",
+        "category": "Ramp, Tandas OKU, Parkir OKU",
+        "details": "3 Ramp, 1 Tandas OKU & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer Dewan Resital, UMS",
+            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Resital_Ramp_1.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/Resital_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/Resital_Ramp_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Luar Bangunan",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/Resital_Toilet_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -458,23 +2580,54 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Fakulti Pertanian Lestari (FPL)",
-        "category": "Ramp, OKU Restroom, OKU Parking",
-        "details": "1 Ramp, 2 OKU designated restrooms & 1 OKU designated parking spot",
-        "markerColor": "yellow"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [118.0085704, 5.9302781]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "Akademi Seni & Teknologi Kreatif (ASTiF)",
-        "category": "Ramp, OKU Restroom, OKU Parking",
-        "details": "5 Ramps, 4 OKU designated restrooms & 1 OKU designated parking spot",
-        "markerColor": "yellow"
+        "hoverImage": "images/ASTIF_Cover.jpg",
+        "category": "Ramp, Tandas OKU, Parkir OKU",
+        "details": "6 Ramp, 4 Tandas OKU & 1 Parkir OKU",
+        "areas": [
+          {
+            "kawasanName": "Aras Bawah (Dalam Bangunan)",
+            "kawasanDetails": "4 Ramp, 3 Toilet",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/ASTIF_Ramp_1.jpg", "images/ASTIF_Ramp_2.jpg", "images/ASTIF_Ramp_3.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/ASTIF_Toilet_1.jpg", "images/ASTIF_Toilet_2.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras Bawah (Luar Bangunan)",
+            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/ASTIF_Ramp_4.jpg"]
+              },
+              {
+                "boxColor": "#c8e5a7",
+                "images": ["images/ASTIF_Parking_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "Aras 1",
+            "kawasanDetails": "1 Ramp, 1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/ASTIF_Ramp_5.jpg"]
+              },
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/ASTIF_Toilet_3.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -484,10 +2637,32 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "DKP Lama",
-        "category": "Ramp, OKU Restroom",
-        "details": "1 Ramp & 1 OKU designated restroom",
-        "markerColor": "yellow"
+        "name": "Dewan Kuliah Pusat - DKP Lama",
+        "hoverImage": "images/DKPL_Cover.jpg",
+        "category": "Ramp, Tandas OKU",
+        "details": "1 Ramp & 1 Tandas OKU",
+        "areas": [
+          {
+            "kawasanName": "Foyer DKP Lama, UMS",
+            "kawasanDetails": "1 Ramp",
+            "facilities": [
+              {
+                "boxColor": "#e5a7a7",
+                "images": ["images/DKPL_Ramp_1.jpg"]
+              }
+            ]
+          },
+          {
+            "kawasanName": "DKP Lama Atas (Luar Bangunan)",
+            "kawasanDetails": "1 Tandas OKU",
+            "facilities": [
+              {
+                "boxColor": "#a7cae5",
+                "images": ["images/DKPL_Toilet_1.jpg"]
+              }
+            ]
+          }
+        ]
       },
       "geometry": {
         "type": "Point",

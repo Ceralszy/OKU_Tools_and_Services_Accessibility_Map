@@ -1,10 +1,450 @@
-body, html{
-    maargin: 0;
+/* 1. Reset the page to prevent scrollbars */
+html, body {
+    margin: 0;
     padding: 0;
     height: 100%;
+    font-family: Arial, sans-serif;
 }
 
-#map{
+/* 2. MOBILE-FIRST BASE: Stack them vertically */
+.app-container {
+    display: flex;
+    flex-direction: column; /* Stacks map on top, sidebar on bottom */
     height: 100vh;
-    width: 100vw;
+}
+
+#map {
+    width: 100%;
+    flex: 1; /* Allows the map to shrink and grow naturally */
+    min-height: 50vh; /* Guarantees the map always gets at least half the phone screen */
+    z-index: 1;
+}
+
+#sidebar {
+    display: none;
+    width: 100%;
+    height: 50vh;
+    background-color: #ffffff;
+    border-top: 3px solid #ddd;
+    box-shadow: 0px -4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto; /* Makes the sidebar scrollable for multiple photos */
+    z-index: 2;
+}
+
+/* 3. DESKTOP/TABLET OVERRIDE: Snap them side-by-side */
+@media (min-width: 768px) {
+    .app-container {
+        flex-direction: row; /* Places them left-to-right */
+    }
+
+    #map {
+        min-height: 100vh;
+    }
+
+    #sidebar {
+        display: none;
+        width: 100%;
+        height: 50vh;
+        background-color: #f4f8fb; /* Light blueish off-white background */
+        box-shadow: 0px -4px 10px rgba(0,0,0,0.1);
+        box-sizing: border-box;
+        overflow-y: auto;
+        z-index: 2;
+        padding: 0; /* Removed padding so the blue header goes edge-to-edge */
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Desktop override for sidebar width/height stays the same */
+    @media (min-width: 768px) {
+        #sidebar {
+            height: 100vh;
+            width: 400px;
+            box-shadow: -4px 0px 10px rgba(0,0,0,0.1);
+        }
+    }
+
+    /* The Solid Blue Header */
+    #sidebar-title {
+        background-color: #0b60a8;
+        color: #ffffff;
+        text-align: center;
+        padding: 20px;
+        margin: 0;
+        font-size: 1.3rem;
+        font-weight: 700;
+    }
+
+    /* Inner padding for the text and images */
+    #sidebar-content {
+        padding: 20px;
+    }
+
+    /* Blue Category Text */
+    .sidebar-category {
+        color: #0b60a8;
+        font-weight: 700;
+        font-size: 1.05rem;
+        margin-top: 0;
+        margin-bottom: 15px;
+        line-height: 1.4;
+    }
+
+    /* Red Arial Details */
+    .sidebar-details {
+        color: #fd1e1e;
+        font-family: Arial, sans-serif; /* Explicitly set to Arial */
+        font-style: italic;
+        font-weight: bold;
+        font-size: 0.90rem;
+        line-height: 1.4;
+    }
+
+    /* Black Kawasan Text */
+    .sidebar-kawasan {
+        color: #000000;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-top: 20px;
+        margin-bottom: 5px;
+        line-height: 1.4;
+    }
+
+    /* Orange Kawasan Sub-text */
+    .sidebar-kawasan-details {
+        color: #f4ab00;
+        font-family: Arial, sans-serif;
+        font-style: italic;
+        font-weight: bold;
+        font-size: 0.95rem;
+        margin-top: 0;
+        margin-bottom: 30px; /* Space between this text and the first photo */
+        line-height: 1.4;
+    }
+
+    /* Light Blue Image Frame */
+    .sidebar-image-frame {
+        background-color: #b5d5e9;
+        padding: 8px;
+        border-radius: 12px;
+
+        /* Centering Magic */
+        width: 95%; /* Prevents the box from touching the absolute edges of the padding */
+        margin: 0 auto 25px auto; /* Top: 0, Right: auto, Bottom: 25px, Left: auto */
+        box-sizing: border-box; /* Ensures the padding doesn't accidentally make it wider than 95% */
+    }
+
+    .sidebar-image-frame img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        display: block;
+        margin-bottom: 0;
+    }
+
+    .sidebar-block-title{
+        color: #0b60a8;
+        font-size: 1.15rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        text-decoration: underline;
+        margin-top:40px;
+        margin-bottom: 15px;
+    }
+}
+
+/* Apply card styles to BOTH Tooltips (hover) and Popups (click) */
+.leaflet-tooltip.custom-hover-card,
+.custom-hover-card .leaflet-popup-content-wrapper {
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    overflow: hidden;
+    width: 280px;
+    white-space: normal;
+    opacity: 1 !important;
+}
+
+/* Strip the default spacing Leaflet forces inside Popups */
+.custom-hover-card .leaflet-popup-content {
+    margin: 0;
+    width: 280px !important;
+}
+
+/* Card Header (Image) */
+.hover-card-header {
+    height: 120px;
+    background-size: cover;
+    background-position: center;
+    background-color: #e2e8f0; /* Fallback color if no image */
+}
+
+/* Card Body (Text) */
+.hover-card-body {
+    padding: 12px;
+    background: #ffffff;
+}
+
+.hover-card-title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #1a202c;
+    margin: 0 0 5px 0 !important;
+    line-height: 1.2;
+}
+
+.hover-card-desc {
+    font-size: 0.85rem;
+    color: #4a5568;
+    margin: 0 !important;
+    line-height: 1.4;
+}
+
+/* --- NEW UI UPGRADES --- */
+
+/* Facility Badges (Pills) */
+.badge-container {
+    display: flex;
+    flex-wrap:
+    wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+     margin-top: 10px;
+}
+
+.facility-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #1a202c;
+    gap: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.overview-title {
+    font-size: 1.1rem;
+    color: #000;
+    margin-bottom: 0;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+
+/* Photo Carousel */
+.carousel-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.carousel-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    gap: 10px;
+    padding-bottom: 5px;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.carousel-container::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-item {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 180px;
+    background-color: #f4f8fb;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,0.1);
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    /* Change the background color here! */
+    background: #0b60a8; /* Currently set to your UMS solid blue */
+    color: #ffffff; /* Makes the arrow symbol white */
+
+    border: none; /* Removed the default border for a cleaner look */
+    border-radius: 4px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    z-index: 10;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-btn.left {
+    left: 5px;
+}
+
+.carousel-btn.right {
+    right: 5px;
+}
+
+/* Floating Facility Label inside Photo */
+.image-label {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #1a202c;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    opacity: 0.92;
+}
+
+/* Block Accordions */
+.blocks-section-title {
+    font-size: 1.0rem;
+    font-weight: 800;
+    color: #4a5568;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.block-accordion {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.block-summary {
+    padding: 15px;
+    font-weight: 800;
+    font-size: 1rem;
+    color: #1a202c;
+    cursor: pointer;
+    background: #f8fafc;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.block-summary::-webkit-details-marker {
+    display: none;
+}
+
+.block-summary::after {
+    content: '\2304';
+    font-size: 1.2rem;
+    color: #1a202c;
+    font-weight: bold;
+}
+
+.block-accordion[open] .block-summary::after {
+    content: '\2303';
+}
+
+.block-content {
+    padding: 15px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Clean up tooltip padding */
+.hover-card-desc {
+    display: none; /* We are replacing the raw text with badges in the tooltip */
+}
+
+/* Sidebar Section Divider */
+.section-divider {
+    border: 0;
+    border-top: 1px solid #cbd5e1; /* Light gray color */
+    margin: 35px 0 5px 0; /* Spacing above and below the line */
+}
+
+/* --- MAP FILTER SYSTEM --- */
+.map-filters {
+    position: absolute;
+    top: 15px;
+    left: 60px; /* Pushed right to clear the map zoom buttons */
+    z-index: 1000; /* Forces it to float above the map layer */
+    display: flex;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    flex-wrap: wrap; /* Allows wrapping on small phone screens */
+}
+
+.filter-toggle {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* Hide the ugly default square checkbox */
+.filter-toggle input {
+    display: none;
+}
+
+/* The unchecked (grayed out) state */
+.filter-toggle span {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #718096;
+    background: #f1f5f9;
+    transition: all 0.2s ease;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* The checked (colored) state. Uses the --active-bg variable from HTML */
+.filter-toggle input:checked + span {
+    background-color: var(--active-bg);
+    color: #1a202c;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Mobile adjustments so it doesn't break the layout */
+@media (max-width: 768px) {
+    .map-filters {
+        top: 10px;
+        left: 50px;
+        padding: 8px;
+        max-width: calc(100vw - 70px);
+        overflow-x: auto;
+        flex-wrap: nowrap; /* Swipes horizontally on phones */
+    }
+    .filter-toggle span {
+        white-space: nowrap;
+    }
 }

@@ -1,18 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UMS OKU Accessibility Map</title>
     <!-- Leaflet CSS -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
-
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/Seal_of_Universiti_Malaysia_Sabah.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
 <body>
+<div class="app-container">
+
+    <!-- Floating Map Filters -->
+    <div id="map-filters" class="map-filters">
+        <label class="filter-toggle" style="--active-bg: #e2e8f0;">
+            <input type="checkbox" id="check-all" checked>
+            <span>All</span>
+        </label>
+        <label class="filter-toggle" style="--active-bg: #e5e1a7;">
+            <input type="checkbox" class="fac-filter" value="tactile" checked>
+            <span><i class="fa-solid fa-shoe-prints"></i> Tactile</span>
+        </label>
+        <label class="filter-toggle" style="--active-bg: #e5a7a7;">
+            <input type="checkbox" class="fac-filter" value="ramp" checked>
+            <span><i class="fa-brands fa-accessible-icon"></i> Ramp</span>
+        </label>
+        <label class="filter-toggle" style="--active-bg: #a7cae5;">
+            <input type="checkbox" class="fac-filter" value="tandas" checked>
+            <span><i class="fa-solid fa-restroom"></i> Tandas OKU</span>
+        </label>
+        <label class="filter-toggle" style="--active-bg: #dca7e5;">
+            <input type="checkbox" class="fac-filter" value="lif" checked>
+            <span><i class="fa-solid fa-elevator"></i> Lif</span>
+        </label>
+        <label class="filter-toggle" style="--active-bg: #c8e5a7;">
+            <input type="checkbox" class="fac-filter" value="parkir" checked>
+            <span><i class="fa-solid fa-square-parking"></i> Parkir OKU</span>
+        </label>
+    </div>
+
+    <!-- The Map -->
     <div id="map"></div>
 
-    !-- Leaflet JS -->
+    <!-- The Sidebar -->
+    <div id="sidebar">
+        <h2 id="sidebar-title">Select a Location</h2>
+        <div id="sidebar-content">
+            <p>Click on any marker on the UMS campus to see accessibility details and photos here.</p>
+        </div>
+    </div>
+</div>
+<div class="map-stats">
+    Total Map Views: <span id="view-count">Loading...</span>
+</div>
+    <!-- Leaflet JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 
     <!-- Custom JS -->
