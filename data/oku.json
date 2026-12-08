@@ -6,12 +6,12 @@
       "properties": {
         "name": "Fakulti Perniagaan, Ekonomi dan Perakaunan (FPEP)",
         "hoverImage": "images/FPEP_Cover.jpg",
-        "category": "Ramp, Tandas OKU, Lif, Parkir OKU",
-        "details": "2 Ramp, 4 Tandas OKU, 1 Lif & 2 Parkir OKU",
+        "category": "Ramp, Tandas OKU, Lif, Parking OKU",
+        "details": "2 Ramp, 4 Tandas OKU, 1 Lif & 2 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer FPEP, UMS",
-            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "2 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -39,7 +39,7 @@
           },
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Parkir OKU",
+            "kawasanDetails": "1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -69,12 +69,12 @@
       "properties": {
         "name": "Fakulti Psikologi & Kerja Sosial (FPKS)",
         "hoverImage": "images/FPKS_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "9 Ramp, 4 Tandas OKU, 1 Lif & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "9 Ramp, 4 Tandas OKU, 1 Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer FPKS, UMS",
-            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "2 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -136,12 +136,12 @@
       "properties": {
         "name": "Fakulti Pendidikan & Pengajian Sukan (FPPS)",
         "hoverImage": "images/FPPS_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "2 Ramp, 4 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "2 Ramp, 4 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer FPPS, UMS",
-            "kawasanDetails": "1 Parkir OKU",
+            "kawasanDetails": "1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -434,12 +434,12 @@
       "properties": {
         "name": "Bahagian Keselamatan, Universiti Malaysia Sabah",
         "hoverImage": "images/Security_Cover.jpg",
-        "category": "Ramp, Parkir OKU",
-        "details": "1 Ramp, 1 Parkir OKU",
+        "category": "Ramp, Parking OKU",
+        "details": "1 Ramp, 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -463,8 +463,8 @@
       "properties": {
         "name": "Pusat Persediaan Sains & Teknologi (PPST)",
         "hoverImage": "images/PPST_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "4 Ramp, 3 Tandas OKU, 1  Lif & 2 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "4 Ramp, 3 Tandas OKU, 1  Lif & 2 Parking OKU",
         "areas": [
           {
             "kawasanName": "Aras Bawah (Dalam Bangunan)",
@@ -482,7 +482,7 @@
           },
           {
             "kawasanName": "Aras Bawah (Luar Bangunan)",
-            "kawasanDetails": "4 Ramp, 2 Parkir OKU",
+            "kawasanDetails": "4 Ramp, 2 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -516,12 +516,12 @@
       "properties": {
         "name": "Pusat Penataran Ilmu & Bahasa (PPIB)",
         "hoverImage": "images/PPIB_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "5 Ramp, 8 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "5 Ramp, 8 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer PPIB, UMS",
-            "kawasanDetails": "2 Ramp, 1 Lif, 1 Parkir OKU",
+            "kawasanDetails": "2 Ramp, 1 Lif, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -593,12 +593,12 @@
       "properties": {
         "name": "Bahagian Perkhidmatan Akademik (BPA)",
         "hoverImage": "images/BPA_Cover.jpg",
-        "category": "Parkir OKU",
-        "details": "1 Parkir OKU",
+        "category": "Parking OKU",
+        "details": "1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer PPIB, UMS",
-            "kawasanDetails": "2 Ramp, 1 Lif, 1 Parkir OKU",
+            "kawasanDetails": "2 Ramp, 1 Lif, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -618,8 +618,8 @@
       "properties": {
         "name": "Dewan Kuliah Pusat 2 - DKP Baru",
         "hoverImage": "images/DKPB_Cover.jpg",
-        "category": "Ramp, Tandas OKU, Parkir OKU",
-        "details": "5 Ramp, 4 Tandas OKU & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU, Parking OKU",
+        "details": "5 Ramp, 4 Tandas OKU & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer (Belakang Bangunan)",
@@ -633,7 +633,7 @@
           },
           {
             "kawasanName": "Aras Bawah (Belakang Bangunan)",
-            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "2 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -671,12 +671,12 @@
       "properties": {
         "name": "Fakulti Perubatan & Sains Kesihatan (FPSK)",
         "hoverImage": "images/FPSK_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "8 Ramp, 24 Tandas OKU, 6  Lif & 3 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "8 Ramp, 24 Tandas OKU, 6  Lif & 3 Parking OKU",
         "areas": [
           {
             "kawasanName": "Luar Bangunan FPSK, UMS",
-            "kawasanDetails": "4 Ramp, 3 Parkir OKU",
+            "kawasanDetails": "4 Ramp, 3 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -1004,12 +1004,12 @@
       "properties": {
         "name": "Perpustakaan UMS",
         "hoverImage": "images/Library_Cover.jpg",
-        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "1 Tactile, 4 Ramp, 6 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "1 Tactile, 4 Ramp, 6 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer Perpustakaan, UMS",
-            "kawasanDetails": "1 Tactile, 1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Tactile, 1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5e1a7",
@@ -1089,8 +1089,8 @@
       "properties": {
         "name": "Jabatan Hal Ehwal Pelajar (JHEP)",
         "hoverImage": "images/JHEP_Cover.jpg",
-        "category": "Tactile, Ramp, Tandas OKU, Parkir OKU",
-        "details": "1 Tactile, 3 Ramp, 1 Tandas OKU & 1 Parkir OKU",
+        "category": "Tactile, Ramp, Tandas OKU, Parking OKU",
+        "details": "1 Tactile, 3 Ramp, 1 Tandas OKU & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer JHEP, UMS",
@@ -1122,7 +1122,7 @@
           },
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Parkir OKU",
+            "kawasanDetails": "1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -1142,12 +1142,12 @@
       "properties": {
         "name": "Masjid UMS",
         "hoverImage": "images/Mosque_Cover.jpg",
-        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "1 Tactile, 3 Ramp, 2 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "1 Tactile, 3 Ramp, 2 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Tactile, 3 Ramp, 2 Tandas OKU, 1  Lif & 1 Parkir OKU",
+            "kawasanDetails": "1 Tactile, 3 Ramp, 2 Tandas OKU, 1  Lif & 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5e1a7",
@@ -1271,12 +1271,12 @@
       "properties": {
         "name": "Fakulti Perhutanan Tropika (FPT)",
         "hoverImage": "images/FPT_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "10 Ramp, 2 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "10 Ramp, 2 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer FPT, UMS",
-            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "2 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -1334,15 +1334,15 @@
       "properties": {
         "name": "Bangunan Canselori",
         "hoverImage": "images/BC_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "3 Ramp, 19 Tandas OKU, 3  Lif & 2 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "3 Ramp, 19 Tandas OKU, 3  Lif & 2 Parking OKU",
         "blocks": [
           {
             "blockName": "BLOK Utara",
             "areas": [
               {
                 "kawasanName": "Luar Bangunan",
-                "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+                "kawasanDetails": "1 Ramp, 1 Parking OKU",
                 "facilities": [
                   {
                     "boxColor": "#e5a7a7",
@@ -1405,7 +1405,7 @@
             "areas": [
               {
                 "kawasanName": "Luar Bangunan",
-                "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+                "kawasanDetails": "1 Ramp, 1 Parking OKU",
                 "facilities": [
                   {
                     "boxColor": "#e5a7a7",
@@ -1499,12 +1499,12 @@
       "properties": {
         "name": "Jabatan Digital (UMS)",
         "hoverImage": "images/Digital_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "1 Ramp, 2 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "1 Ramp, 2 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer Jabatan Digital, UMS",
-            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -1552,8 +1552,8 @@
       "properties": {
         "name": "Fakulti Pemakanan & Sains Makanan (FSMP)",
         "hoverImage": "images/FSMP_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "11 Ramp, 3 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "11 Ramp, 3 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer FSMP, UMS",
@@ -1585,7 +1585,7 @@
           },
           {
             "kawasanName": "Aras Bawah (Luar Bangunan)",
-            "kawasanDetails": "5 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "5 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -1629,12 +1629,12 @@
       "properties": {
         "name": "Fakulti Komputeran & Informatik (FKI)",
         "hoverImage": "images/FKI_Cover.jpg",
-        "category": "Ramp, Tandas OKU, Parkir OKU",
-        "details": "1 Ramp, 6 Tandas OKU & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU, Parking OKU",
+        "details": "1 Ramp, 6 Tandas OKU & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Tempat Letak Kereta",
-            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -1692,8 +1692,8 @@
       "properties": {
         "name": "Fakulti Kejuruteraan (FKJ)",
         "hoverImage": "images/FKJ_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "5 Ramp, 20 Tandas OKU, 3  Lif & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "5 Ramp, 20 Tandas OKU, 3  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer FKJ, UMS",
@@ -1707,7 +1707,7 @@
           },
           {
             "kawasanName": "Hadapan Bangunan",
-            "kawasanDetails": "1 Parkir OKU",
+            "kawasanDetails": "1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -1907,12 +1907,12 @@
       "properties": {
         "name": "Pusat Rawatan Warga",
         "hoverImage": "images/PRW_Cover.jpg",
-        "category": "Ramp, Tandas OKU, Parkir OKU",
-        "details": "2 Ramp, 1 Tandas OKU & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU, Parking OKU",
+        "details": "2 Ramp, 1 Tandas OKU & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer PRW, UMS",
-            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -1958,12 +1958,12 @@
       "properties": {
         "name": "Pusat Sukan",
         "hoverImage": "images/PS_Cover.jpg",
-        "category": "Ramp, Tandas OKU, Parkir OKU",
-        "details": "2 Ramp, 1 Tandas OKU & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU, Parking OKU",
+        "details": "2 Ramp, 1 Tandas OKU & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer Pusat Sukan, UMS",
-            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -2009,12 +2009,12 @@
       "properties": {
         "name": "Jabatan Pembangunan & Penyelenggaraan (JPP)",
         "hoverImage": "images/JPP_Cover.jpg",
-        "category": "Ramp, Parkir OKU",
-        "details": "1 Ramp & 1 Parkir OKU",
+        "category": "Ramp, Parking OKU",
+        "details": "1 Ramp & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -2038,8 +2038,8 @@
       "properties": {
         "name": "Pusat Pengajian Pascasiswazah",
         "hoverImage": "images/PPP_Cover.jpg",
-        "category": "Ramp, Parkir OKU",
-        "details": "2 Ramp & 4 Parkir OKU",
+        "category": "Ramp, Parking OKU",
+        "details": "2 Ramp & 4 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer Pusat Pengajian Pascasiswazah, UMS",
@@ -2053,7 +2053,7 @@
           },
           {
             "kawasanName": "Foyer Pusat Pengajian Pascasiswazah, UMS",
-            "kawasanDetails": "4 Parkir OKU",
+            "kawasanDetails": "4 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -2073,12 +2073,12 @@
       "properties": {
         "name": "Pusat Penyelidikan & Inovasi (PPI)",
         "hoverImage": "images/PPI_Cover.jpg",
-        "category": "Parkir OKU",
-        "details": "1 Parkir OKU",
+        "category": "Parking OKU",
+        "details": "1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Parkir OKU",
+            "kawasanDetails": "1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -2137,8 +2137,8 @@
       "properties": {
         "name": "Kolej Kediaman Tun Fuad (KKTF)",
         "hoverImage": "images/KKTF_Cover.jpg",
-        "category": "Tactile, Ramp, Tandas OKU, Parkir OKU",
-        "details": "4 Tactile, 11 Ramp, 4 Tandas OKU & 2 Parkir OKU",
+        "category": "Tactile, Ramp, Tandas OKU, Parking OKU",
+        "details": "4 Tactile, 11 Ramp, 4 Tandas OKU & 2 Parking OKU",
         "areas": [
           {
             "kawasanName": "Blok G (Blok Lelaki OKU)",
@@ -2198,7 +2198,7 @@
           },
           {
             "kawasanName": "Dewan Serbaguna KKTF, UMS",
-            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "2 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -2212,7 +2212,7 @@
           },
           {
             "kawasanName": "Kafeteria KKTF, UMS",
-            "kawasanDetails": "3 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "3 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -2271,8 +2271,8 @@
       "properties": {
         "name": "Institut Penyelidikan Bioteknologi (IPB)",
         "hoverImage": "images/IPB_Cover.jpg",
-        "category": "Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "3 Ramp, 2 Tandas OKU, 1  Lif & 2 Parkir OKU",
+        "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "3 Ramp, 2 Tandas OKU, 1  Lif & 2 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer IPB, UMS",
@@ -2318,7 +2318,7 @@
           },
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "2 Parkir OKU",
+            "kawasanDetails": "2 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -2338,8 +2338,8 @@
       "properties": {
         "name": "Institut Penyelidikan Marin Borneo (IPMB)",
         "hoverImage": "images/IPMB_Cover.jpg",
-        "category": "Ramp, Tandas OKU, Parkir OKU",
-        "details": "1 Ramp, 2 Tandas OKU & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU, Parking OKU",
+        "details": "1 Ramp, 2 Tandas OKU & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Aras Bawah (Dalam Bangunan)",
@@ -2363,7 +2363,7 @@
           },
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Parkir OKU",
+            "kawasanDetails": "1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -2393,8 +2393,8 @@
       "properties": {
         "name": "Fakulti Sains Sosial & Kemanusiaan (FSSK)",
         "hoverImage": "images/FSSK_Cover.jpg",
-        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parkir OKU",
-        "details": "2 Tactile, 3 Ramp, 7 Tandas OKU, 1  Lif & 1 Parkir OKU",
+        "category": "Tactile, Ramp, Tandas OKU,  Lif, Parking OKU",
+        "details": "2 Tactile, 3 Ramp, 7 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer FSSK, UMS",
@@ -2416,7 +2416,7 @@
           },
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Parkir OKU",
+            "kawasanDetails": "1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
@@ -2484,8 +2484,8 @@
       "properties": {
         "name": "Pusat Minda Lestari (PML)",
         "hoverImage": "images/PML_Cover.jpg",
-        "category": "Ramp, Parkir OKU",
-        "details": "7 Ramp & 1 Parkir OKU",
+        "category": "Ramp, Parking OKU",
+        "details": "7 Ramp & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer PML, UMS",
@@ -2509,7 +2509,7 @@
           },
           {
             "kawasanName": "Luar Bangunan",
-            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -2533,12 +2533,12 @@
       "properties": {
         "name": "Dewan Resital",
         "hoverImage": "images/Resital_Cover.jpg",
-        "category": "Ramp, Tandas OKU, Parkir OKU",
-        "details": "3 Ramp, 1 Tandas OKU & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU, Parking OKU",
+        "details": "3 Ramp, 1 Tandas OKU & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Foyer Dewan Resital, UMS",
-            "kawasanDetails": "2 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "2 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
@@ -2582,8 +2582,8 @@
       "properties": {
         "name": "Akademi Seni & Teknologi Kreatif (ASTiF)",
         "hoverImage": "images/ASTIF_Cover.jpg",
-        "category": "Ramp, Tandas OKU, Parkir OKU",
-        "details": "6 Ramp, 4 Tandas OKU & 1 Parkir OKU",
+        "category": "Ramp, Tandas OKU, Parking OKU",
+        "details": "6 Ramp, 4 Tandas OKU & 1 Parking OKU",
         "areas": [
           {
             "kawasanName": "Aras Bawah (Dalam Bangunan)",
@@ -2601,7 +2601,7 @@
           },
           {
             "kawasanName": "Aras Bawah (Luar Bangunan)",
-            "kawasanDetails": "1 Ramp, 1 Parkir OKU",
+            "kawasanDetails": "1 Ramp, 1 Parking OKU",
             "facilities": [
               {
                 "boxColor": "#e5a7a7",
