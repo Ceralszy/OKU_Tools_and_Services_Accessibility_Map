@@ -1,22 +1,15 @@
-/* 1. Reset the page to prevent scrollbars */
-html, body {
-    margin: 0;
-    padding: 0;
-    height: 100%;
-    font-family: Arial, sans-serif;
-}
 
 /* 2. MOBILE-FIRST BASE: Stack them vertically */
 .app-container {
     display: flex;
     flex-direction: column; /* Stacks map on top, sidebar on bottom */
-    height: 100vh;
+    height: 800px;
 }
 
 #map {
     width: 100%;
     flex: 1; /* Allows the map to shrink and grow naturally */
-    min-height: 50vh; /* Guarantees the map always gets at least half the phone screen */
+    min-height: 800px; /* Guarantees the map always gets at least half the phone screen */
     z-index: 1;
 }
 

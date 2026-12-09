@@ -78,7 +78,7 @@ function createBadges(text) {
         else if (lower.includes('ramp')) { color = '#e5a7a7'; icon = '<i class="fa-brands fa-accessible-icon"></i>'; } // Red
         else if (lower.includes('tandas')) { color = '#a7cae5'; icon = '<i class="fa-solid fa-restroom"></i>'; } // Blue
         else if (lower.includes('lif')) { color = '#dca7e5'; icon = '<i class="fa-solid fa-elevator"></i>'; } // Purple
-        else if (lower.includes('parkir')) { color = '#c8e5a7'; icon = '<i class="fa-solid fa-square-parking"></i>'; } // Green
+        else if (lower.includes('parking')) { color = '#c8e5a7'; icon = '<i class="fa-solid fa-square-parking"></i>'; } // Green
 
         badgesHTML += `<span class="facility-badge" style="background-color: ${color};">${icon} ${item}</span>`;
     });
@@ -256,7 +256,7 @@ fetch('data/oku.json')
                                     else if(facility.boxColor === "#e5a7a7") facName = "Ramp";
                                     else if(facility.boxColor === "#a7cae5") facName = "Tandas";
                                     else if(facility.boxColor === "#dca7e5") facName = "Lif";
-                                    else if(facility.boxColor === "#c8e5a7") facName = "Parkir OKU";
+                                    else if(facility.boxColor === "#c8e5a7") facName = "Parking OKU";
 
                                     if (facility.images && facility.images.length > 0) {
                                         facility.images.forEach(imagePath => {
