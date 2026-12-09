@@ -6,6 +6,7 @@
       "properties": {
         "name": "Fakulti Perniagaan, Ekonomi dan Perakaunan (FPEP)",
         "hoverImage": "images/FPEP_Cover.jpg",
+        "audio": "audio/fpep.mp3",
         "category": "Ramp, Tandas OKU, Lif, Parking OKU",
         "details": "2 Ramp, 4 Tandas OKU, 1 Lif & 2 Parking OKU",
         "areas": [
@@ -69,6 +70,7 @@
       "properties": {
         "name": "Fakulti Psikologi & Kerja Sosial (FPKS)",
         "hoverImage": "images/FPKS_Cover.jpg",
+        "audio": "audio/fpks.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "9 Ramp, 4 Tandas OKU, 1 Lif & 1 Parking OKU",
         "areas": [
@@ -136,6 +138,7 @@
       "properties": {
         "name": "Fakulti Pendidikan & Pengajian Sukan (FPPS)",
         "hoverImage": "images/FPPS_Cover.jpg",
+        "audio": "audio/fpps.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "2 Ramp, 4 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
@@ -199,6 +202,7 @@
       "properties": {
         "name": "Fakulti Sains & Teknologi (FST)",
         "hoverImage": "images/FST_Cover.jpg",
+        "audio": "audio/fst.mp3",
         "category": "Ramp, Tandas OKU,  Lif",
         "details": "5 Ramp, 39 Tandas OKU & 2  Lif",
         "blocks": [
@@ -409,6 +413,7 @@
       "properties": {
         "name": "EcoCampus Visitor Information Centre (EVIC)",
         "hoverImage": "images/Eco_Cover.jpg",
+        "audio": "audio/eco.mp3",
         "category": "Ramp",
         "details": "3 Ramp",
         "areas": [
@@ -434,6 +439,7 @@
       "properties": {
         "name": "Bahagian Keselamatan, Universiti Malaysia Sabah",
         "hoverImage": "images/Security_Cover.jpg",
+        "audio": "audio/security.mp3",
         "category": "Ramp, Parking OKU",
         "details": "1 Ramp, 1 Parking OKU",
         "areas": [
@@ -463,6 +469,7 @@
       "properties": {
         "name": "Pusat Persediaan Sains & Teknologi (PPST)",
         "hoverImage": "images/PPST_Cover.jpg",
+        "audio": "audio/ppst.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "4 Ramp, 3 Tandas OKU, 1  Lif & 2 Parking OKU",
         "areas": [
@@ -516,6 +523,7 @@
       "properties": {
         "name": "Pusat Penataran Ilmu & Bahasa (PPIB)",
         "hoverImage": "images/PPIB_Cover.jpg",
+        "audio": "audio/ppib.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "5 Ramp, 8 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
@@ -593,6 +601,7 @@
       "properties": {
         "name": "Bahagian Perkhidmatan Akademik (BPA)",
         "hoverImage": "images/BPA_Cover.jpg",
+        "audio": "audio/bpa.mp3",
         "category": "Parking OKU",
         "details": "1 Parking OKU",
         "areas": [
@@ -618,6 +627,7 @@
       "properties": {
         "name": "Dewan Kuliah Pusat 2 - DKP Baru",
         "hoverImage": "images/DKPB_Cover.jpg",
+        "audio": "audio/dkpb.mp3",
         "category": "Ramp, Tandas OKU, Parking OKU",
         "details": "5 Ramp, 4 Tandas OKU & 1 Parking OKU",
         "areas": [
@@ -671,6 +681,7 @@
       "properties": {
         "name": "Fakulti Perubatan & Sains Kesihatan (FPSK)",
         "hoverImage": "images/FPSK_Cover.jpg",
+        "audio": "audio/fpsk.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "8 Ramp, 24 Tandas OKU, 6  Lif & 3 Parking OKU",
         "areas": [
@@ -1004,6 +1015,7 @@
       "properties": {
         "name": "Perpustakaan UMS",
         "hoverImage": "images/Library_Cover.jpg",
+        "audio": "audio/library.mp3",
         "category": "Tactile, Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "1 Tactile, 4 Ramp, 6 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
@@ -1089,6 +1101,7 @@
       "properties": {
         "name": "Jabatan Hal Ehwal Pelajar (JHEP)",
         "hoverImage": "images/JHEP_Cover.jpg",
+        "audio": "audio/jhep.mp3",
         "category": "Tactile, Ramp, Tandas OKU, Parking OKU",
         "details": "1 Tactile, 3 Ramp, 1 Tandas OKU & 1 Parking OKU",
         "areas": [
@@ -1142,6 +1155,7 @@
       "properties": {
         "name": "Masjid UMS",
         "hoverImage": "images/Mosque_Cover.jpg",
+        "audio": "audio/mosque.mp3",
         "category": "Tactile, Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "1 Tactile, 3 Ramp, 2 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
@@ -1183,6 +1197,7 @@
       "properties": {
         "name": "Pusat Islam UMS (PIUMS)",
         "hoverImage": "images/PIUMS_Cover.jpg",
+        "audio": "audio/piums.mp3",
         "category": "Tandas OKU",
         "details": "1 Tandas OKU",
         "areas": [
@@ -1208,6 +1223,7 @@
       "properties": {
         "name": "Dewan Canselor",
         "hoverImage": "images/DC_Cover.jpg",
+        "audio": "audio/dc.mp3",
         "category": "Ramp, Tandas OKU",
         "details": "14 Ramp & 3 Tandas OKU",
         "areas": [
@@ -1271,6 +1287,7 @@
       "properties": {
         "name": "Fakulti Perhutanan Tropika (FPT)",
         "hoverImage": "images/FPT_Cover.jpg",
+        "audio": "audio/fpt.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "10 Ramp, 2 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
@@ -1334,6 +1351,7 @@
       "properties": {
         "name": "Bangunan Canselori",
         "hoverImage": "images/BC_Cover.jpg",
+        "audio": "audio/bc.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "3 Ramp, 19 Tandas OKU, 3  Lif & 2 Parking OKU",
         "blocks": [
@@ -1499,6 +1517,7 @@
       "properties": {
         "name": "Jabatan Digital (UMS)",
         "hoverImage": "images/Digital_Cover.jpg",
+        "audio": "audio/digital.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "1 Ramp, 2 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
@@ -1552,6 +1571,7 @@
       "properties": {
         "name": "Fakulti Sains Makanan & Pemakanan (FSMP)",
         "hoverImage": "images/FSMP_Cover.jpg",
+        "audio": "audio/fsmp.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "11 Ramp, 3 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
@@ -1629,6 +1649,7 @@
       "properties": {
         "name": "Fakulti Komputeran & Informatik (FKI)",
         "hoverImage": "images/FKI_Cover.jpg",
+        "audio": "audio/fki.mp3",
         "category": "Ramp, Tandas OKU, Parking OKU",
         "details": "1 Ramp, 6 Tandas OKU & 1 Parking OKU",
         "areas": [
@@ -1692,6 +1713,7 @@
       "properties": {
         "name": "Fakulti Kejuruteraan (FKJ)",
         "hoverImage": "images/FKJ_Cover.jpg",
+        "audio": "audio/fkj.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "5 Ramp, 20 Tandas OKU, 3  Lif & 1 Parking OKU",
         "areas": [
@@ -1907,6 +1929,7 @@
       "properties": {
         "name": "Pusat Rawatan Warga",
         "hoverImage": "images/PRW_Cover.jpg",
+        "audio": "audio/prw.mp3",
         "category": "Ramp, Tandas OKU, Parking OKU",
         "details": "2 Ramp, 1 Tandas OKU & 1 Parking OKU",
         "areas": [
@@ -1958,6 +1981,7 @@
       "properties": {
         "name": "Pusat Sukan",
         "hoverImage": "images/PS_Cover.jpg",
+        "audio": "audio/ps.mp3",
         "category": "Ramp, Tandas OKU, Parking OKU",
         "details": "2 Ramp, 1 Tandas OKU & 1 Parking OKU",
         "areas": [
@@ -2009,6 +2033,7 @@
       "properties": {
         "name": "Jabatan Pembangunan & Penyelenggaraan (JPP)",
         "hoverImage": "images/JPP_Cover.jpg",
+        "audio": "audio/jpp.mp3",
         "category": "Ramp, Parking OKU",
         "details": "1 Ramp & 1 Parking OKU",
         "areas": [
@@ -2038,6 +2063,7 @@
       "properties": {
         "name": "Pusat Pengajian Pascasiswazah",
         "hoverImage": "images/PPP_Cover.jpg",
+        "audio": "audio/ppp.mp3",
         "category": "Ramp, Parking OKU",
         "details": "2 Ramp & 4 Parking OKU",
         "areas": [
@@ -2073,6 +2099,7 @@
       "properties": {
         "name": "Pusat Penyelidikan & Inovasi (PPI)",
         "hoverImage": "images/PPI_Cover.jpg",
+        "audio": "audio/ppi.mp3",
         "category": "Parking OKU",
         "details": "1 Parking OKU",
         "areas": [
@@ -2098,6 +2125,7 @@
       "properties": {
         "name": "Pusat Instrumentasi & Perkhidmatan Sains (PIPS)",
         "hoverImage": "images/PIPS_Cover.jpg",
+        "audio": "audio/pips.mp3",
         "category": "Ramp, Tandas OKU",
         "details": "4 Ramp & 1 Tandas OKU",
         "areas": [
@@ -2137,6 +2165,7 @@
       "properties": {
         "name": "Kolej Kediaman Tun Fuad (KKTF)",
         "hoverImage": "images/KKTF_Cover.jpg",
+        "audio": "audio/kktf.mp3",
         "category": "Tactile, Ramp, Tandas OKU, Parking OKU",
         "details": "4 Tactile, 11 Ramp, 4 Tandas OKU & 2 Parking OKU",
         "areas": [
@@ -2236,6 +2265,7 @@
       "properties": {
         "name": "Kolej Kediaman Tun Mustapha (KKTM)",
         "hoverImage": "images/KKTM_Cover.jpg",
+        "audio": "audio/kktm.mp3",
         "category": "Ramp",
         "details": "5 Ramp",
         "areas": [
@@ -2271,6 +2301,7 @@
       "properties": {
         "name": "Institut Penyelidikan Bioteknologi (IPB)",
         "hoverImage": "images/IPB_Cover.jpg",
+        "audio": "audio/ipb.mp3",
         "category": "Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "3 Ramp, 2 Tandas OKU, 1  Lif & 2 Parking OKU",
         "areas": [
@@ -2338,6 +2369,7 @@
       "properties": {
         "name": "Institut Penyelidikan Marin Borneo (IPMB)",
         "hoverImage": "images/IPMB_Cover.jpg",
+        "audio": "audio/ipmb.mp3",
         "category": "Ramp, Tandas OKU, Parking OKU",
         "details": "1 Ramp, 2 Tandas OKU & 1 Parking OKU",
         "areas": [
@@ -2393,6 +2425,7 @@
       "properties": {
         "name": "Fakulti Sains Sosial & Kemanusiaan (FSSK)",
         "hoverImage": "images/FSSK_Cover.jpg",
+        "audio": "audio/fssk.mp3",
         "category": "Tactile, Ramp, Tandas OKU,  Lif, Parking OKU",
         "details": "2 Tactile, 3 Ramp, 7 Tandas OKU, 1  Lif & 1 Parking OKU",
         "areas": [
@@ -2484,6 +2517,7 @@
       "properties": {
         "name": "Pusat Minda Lestari (PML)",
         "hoverImage": "images/PML_Cover.jpg",
+        "audio": "audio/pml.mp3",
         "category": "Ramp, Parking OKU",
         "details": "7 Ramp & 1 Parking OKU",
         "areas": [
@@ -2533,6 +2567,7 @@
       "properties": {
         "name": "Dewan Resital",
         "hoverImage": "images/Resital_Cover.jpg",
+        "audio": "audio/resital.mp3",
         "category": "Ramp, Tandas OKU, Parking OKU",
         "details": "3 Ramp, 1 Tandas OKU & 1 Parking OKU",
         "areas": [
@@ -2582,6 +2617,7 @@
       "properties": {
         "name": "Akademi Seni & Teknologi Kreatif (ASTiF)",
         "hoverImage": "images/ASTIF_Cover.jpg",
+        "audio": "audio/astif.mp3",
         "category": "Ramp, Tandas OKU, Parking OKU",
         "details": "6 Ramp, 4 Tandas OKU & 1 Parking OKU",
         "areas": [
@@ -2639,6 +2675,7 @@
       "properties": {
         "name": "Dewan Kuliah Pusat - DKP Lama",
         "hoverImage": "images/DKPL_Cover.jpg",
+        "audio": "audio/dkpl.mp3",
         "category": "Ramp, Tandas OKU",
         "details": "1 Ramp & 1 Tandas OKU",
         "areas": [
