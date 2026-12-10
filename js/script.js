@@ -23,7 +23,7 @@ let minimumZoom = isMobile ? 15 : 16;  // Allows zooming out one extra step on p
 
 // 2. Initialize the map with the restrictions applied
 const map = L.map('map', {
-    center: [6.0414, 116.1237],
+    center: [6.0414, 116.1190],
     zoom: startingZoom,         // Uses the dynamic variable
     maxBounds: bounds,
     maxBoundsViscosity: 1.0,
