@@ -20,7 +20,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FPEP_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/FPEP_Parking_1.jpg"]
               }
             ]
           },
@@ -44,7 +44,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FPEP_Tempat Letak Kereta_2.jpg"]
+                "images": ["images/FPEP_Parking_2.jpg"]
               }
             ]
           },
@@ -84,7 +84,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FPKS_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/FPKS_Parking_1.jpg"]
               }
             ]
           },
@@ -453,7 +453,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/Security_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/Security_Parking_1.jpg"]
               }
             ]
           }
@@ -497,7 +497,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/PPST_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/PPST_Parking_1.jpg"]
               }
             ]
           },
@@ -541,7 +541,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/PPIB_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/PPIB_Parking_1.jpg"]
               }
             ]
           },
@@ -611,7 +611,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/BPA_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/BPA_Parking_1.jpg"]
               }
             ]
           }
@@ -651,7 +651,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/DKPB_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/DKPB_Parking_1.jpg"]
               }
             ]
           },
@@ -695,7 +695,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FPSK_Tempat Letak Kereta_1.jpg", "images/FPSK_Tempat Letak Kereta_2.jpg"]
+                "images": ["images/FPSK_Parking_1.jpg", "images/FPSK_Parking_2.jpg"]
               }
             ]
           }
@@ -1033,7 +1033,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/Library_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/Library_Parking_1.jpg"]
               }
             ]
           },
@@ -1139,7 +1139,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/Library_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/Library_Parking_1.jpg"]
               }
             ]
           }
@@ -1181,7 +1181,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/Mosque_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/Mosque_Parking_1.jpg"]
               }
             ]
           }
@@ -1301,7 +1301,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FPT_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/FPT_Parking_1.jpg"]
               }
             ]
           },
@@ -1368,7 +1368,7 @@
                   },
                   {
                     "boxColor": "#c8e5a7",
-                    "images": ["images/BC_Tempat Letak Kereta_1.jpg"]
+                    "images": ["images/BC_Parking_1.jpg"]
                   }
                 ]
               },
@@ -1431,7 +1431,7 @@
                   },
                   {
                     "boxColor": "#c8e5a7",
-                    "images": ["images/BC_Tempat Letak Kereta_2.jpg"]
+                    "images": ["images/BC_Parking_2.jpg"]
                   }
                 ]
               },
@@ -1531,7 +1531,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/Digital_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/Digital_Parking_1.jpg"]
               }
             ]
           },
@@ -1613,7 +1613,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FSMP_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/FSMP_Parking_1.jpg"]
               }
             ]
           },
@@ -1663,7 +1663,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FKI_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/FKI_Parking_1.jpg"]
               }
             ]
           },
@@ -1733,7 +1733,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FKJ_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/FKJ_Parking_1.jpg"]
               }
             ]
           },
@@ -1943,7 +1943,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/PRW_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/PRW_Parking_1.jpg"]
               }
             ]
           },
@@ -1995,7 +1995,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/PS_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/PS_Parking_1.jpg"]
               }
             ]
           },
@@ -2047,7 +2047,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/JPP_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/JPP_Parking_1.jpg"]
               }
             ]
           }
@@ -2083,7 +2083,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/PPP_Tempat Letak Kereta_1.jpg", "images/PPP_Tempat Letak Kereta_2.jpg", "images/PPP_Tempat Letak Kereta_3.jpg", "images/PPP_Tempat Letak Kereta_4.jpg"]
+                "images": ["images/PPP_Parking_1.jpg", "images/PPP_Parking_2.jpg", "images/PPP_Parking_3.jpg", "images/PPP_Parking_4.jpg"]
               }
             ]
           }
@@ -2109,7 +2109,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/PPI_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/PPI_Parking_1.jpg"]
               }
             ]
           }
@@ -2235,7 +2235,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/KKTF_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/KKTF_Parking_1.jpg"]
               }
             ]
           },
@@ -2249,7 +2249,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/KKTF_Tempat Letak Kereta_2.jpg"]
+                "images": ["images/KKTF_Parking_2.jpg"]
               }
             ]
           }
@@ -2353,7 +2353,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/IPB_Tempat Letak Kereta_1.jpg", "images/IPB_Tempat Letak Kereta_2.jpg"]
+                "images": ["images/IPB_Parking_1.jpg", "images/IPB_Parking_2.jpg"]
               }
             ]
           }
@@ -2399,7 +2399,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/IPMB_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/IPMB_Parking_1.jpg"]
               }
             ]
           },
@@ -2453,7 +2453,7 @@
             "facilities": [
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/FSSK_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/FSSK_Parking_1.jpg"]
               }
             ]
           },
@@ -2551,7 +2551,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/PML_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/PML_Parking_1.jpg"]
               }
             ]
           }
@@ -2581,7 +2581,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/Resital_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/Resital_Parking_1.jpg"]
               }
             ]
           },
@@ -2645,7 +2645,7 @@
               },
               {
                 "boxColor": "#c8e5a7",
-                "images": ["images/ASTIF_Tempat Letak Kereta_1.jpg"]
+                "images": ["images/ASTIF_Parking_1.jpg"]
               }
             ]
           },
