@@ -204,7 +204,7 @@
         "hoverImage": "images/FST_Cover.jpg",
         "audio": "audio/fst.mp3",
         "category": "Ramp, Tandas OKU,  Lif",
-        "details": "5 Ramp, 39 Tandas OKU & 2  Lif",
+        "details": "5 Ramp, 39 Tandas OKU & 2 Lif",
         "blocks": [
           {
             "blockName": "BLOK A (KIRI)",
@@ -441,7 +441,7 @@
         "hoverImage": "images/Security_Cover.jpg",
         "audio": "audio/security.mp3",
         "category": "Ramp, Tempat Letak Kereta OKU",
-        "details": "1 Ramp, 1 Tempat Letak Kereta OKU",
+        "details": "1 Ramp & 1 Tempat Letak Kereta OKU",
         "areas": [
           {
             "kawasanName": "Luar Bangunan",
